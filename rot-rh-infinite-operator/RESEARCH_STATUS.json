@@ -1,0 +1,9 @@
+{
+  "repository": "rot-hp-infinite-operator",
+  "version": "0.1.0",
+  "generated_date": "2026-08-07",
+  "research_status": "fixed-cutoff infinite self-adjoint operator framework",
+  "claim_boundary": "not RH proof; not exact Hilbert-Polya identification",
+  "arithmetic_secular_formula_included": false,
+  "reason": "exact validated project-specific secular/scattering formula was not recoverable from the available conversation context; interface is provided rather than inventing one"
+}
